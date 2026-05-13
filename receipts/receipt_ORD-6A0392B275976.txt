@@ -1,0 +1,19 @@
+=== AUTHENTIC FILIPINO CUISINE ===
+Order Receipt
+
+Order Number: ORD-6A0392B275976
+Date: May 13, 2026 04:50 AM
+Order Type: Dine_in
+Payment Method: Cash
+Payment Status: Pending
+
+Items:
+----------------------------------------
+Adobo | Qty: 1 | Price: ₱250.00 | Subtotal: ₱250.00
+Lechon Kawali | Qty: 1 | Price: ₱300.00 | Subtotal: ₱300.00
+Satti | Qty: 1 | Price: ₱180.00 | Subtotal: ₱180.00
+----------------------------------------
+Subtotal: ₱730.00
+Total Amount: ₱817.60
+
+Thank you for ordering with us!

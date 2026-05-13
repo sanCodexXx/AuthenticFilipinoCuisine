@@ -1,0 +1,17 @@
+=== AUTHENTIC FILIPINO CUISINE ===
+Order Receipt
+
+Order Number: ORD-6A038A7A4C6FE
+Date: May 13, 2026 04:15 AM
+Order Type: Dine_in
+Payment Method: Cash
+Payment Status: Pending
+
+Items:
+----------------------------------------
+Bagnet | Qty: 3 | Price: ₱120.00 | Subtotal: ₱360.00
+----------------------------------------
+Subtotal: ₱360.00
+Total Amount: ₱403.20
+
+Thank you for ordering with us!

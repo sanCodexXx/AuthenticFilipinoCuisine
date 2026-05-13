@@ -1,0 +1,20 @@
+=== AUTHENTIC FILIPINO CUISINE ===
+Order Receipt
+
+Order Number: ORD-6A03920022BA6
+Date: May 13, 2026 04:48 AM
+Order Type: Dine_in
+Payment Method: Cash
+Payment Status: Pending
+
+Items:
+----------------------------------------
+Beef Rendang | Qty: 1 | Price: ₱350.00 | Subtotal: ₱350.00
+Lechon Kawali | Qty: 1 | Price: ₱300.00 | Subtotal: ₱300.00
+Sinigang | Qty: 1 | Price: ₱280.00 | Subtotal: ₱280.00
+Piyanggang Manok | Qty: 1 | Price: ₱280.00 | Subtotal: ₱280.00
+----------------------------------------
+Subtotal: ₱1,210.00
+Total Amount: ₱1,355.20
+
+Thank you for ordering with us!

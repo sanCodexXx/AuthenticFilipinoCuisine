@@ -1,0 +1,19 @@
+=== AUTHENTIC FILIPINO CUISINE ===
+Order Receipt
+
+Order Number: ORD-6A03927D428D8
+Date: May 13, 2026 04:50 AM
+Order Type: Dine_in
+Payment Method: Cash
+Payment Status: Pending
+
+Items:
+----------------------------------------
+Adobo | Qty: 1 | Price: ₱250.00 | Subtotal: ₱250.00
+Piyanggang Manok | Qty: 1 | Price: ₱280.00 | Subtotal: ₱280.00
+La Paz Batchoy | Qty: 1 | Price: ₱180.00 | Subtotal: ₱180.00
+----------------------------------------
+Subtotal: ₱710.00
+Total Amount: ₱795.20
+
+Thank you for ordering with us!

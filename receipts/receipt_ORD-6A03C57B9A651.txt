@@ -1,0 +1,26 @@
+========================================
+    AUTHENTIC FILIPINO CUISINE
+========================================
+
+ORDER RECEIPT
+
+Order Number: ORD-6A03C57B9A651
+Date: May 13, 2026 08:27 AM
+Order Type: Takeout
+Payment Method: Cash on Pickup
+
+----------------------------------------
+ITEMS:
+----------------------------------------
+Chicken Adobo
+  Qty: 2 x ₱150.00 = ₱300.00
+
+----------------------------------------
+Subtotal: ₱300.00
+Tax (12%): ₱36.00
+TOTAL AMOUNT: ₱336.00
+
+========================================
+Thank you for ordering with us!
+For inquiries: afc@gmail.com | +63 XXX XXX XXXX
+========================================

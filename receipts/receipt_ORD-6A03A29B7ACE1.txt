@@ -1,0 +1,16 @@
+=== AUTHENTIC FILIPINO CUISINE ===
+Order Receipt
+
+Order Number: ORD-6A03A29B7ACE1
+Date: May 13, 2026 05:58 AM
+Order Type: Dine_in
+Payment Method: Cash on Pickup
+
+Items:
+----------------------------------------
+Beef Rendang | Qty: 2 | Price: ₱350.00 | Subtotal: ₱700.00
+----------------------------------------
+Subtotal: ₱700.00
+Total Amount: ₱784.00
+
+Thank you for ordering with us!
